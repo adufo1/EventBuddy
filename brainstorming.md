@@ -99,13 +99,13 @@ Each person adds their initials next to the ideas they like (3 votes each).
 - Scope: The app is manageable to build by starting with an event list, event details, saved events, and reminders. More advanced features can be added later if time allows. 
 - API: The free Ticketmaster Discovery API is a potential option for retrieving event information, including event names, dates, venues, and locations. Campus-specific events may need to be added manually if they are not available through the API.
 
-### Idea 3: (name)
-- **Mobile:** 
-- **Story:** 
-- **Market:** 
-- **Habit:** 
-- **Scope:** 
-- **API:** 
+### Idea 3: TrueCalendar
+- The app uses mobile features like location to determine when to alert a user, the device's calendar for accurate day/date functionality, and the device microphone in order to track sleep quality.
+- **Story:** The story of this app is to help me with my time management and planning. I want to extend it to others as well to give them a reliable way to plan and keep deadlines
+- **Market:** The target audience is anyone who needs to keep deadlines and remain organized.
+- **Habit:** Will be utilized every day, multiple times a day.
+- **Scope:** This could be completed in a 2 month timeframe.
+- **API:** Google Calendar API would be used for calendar generation and deadline tracking. 
 
 ---
 
