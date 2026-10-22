@@ -84,12 +84,12 @@ Each person adds their initials next to the ideas they like (3 votes each).
 
 
 ### Idea 1: FrideChef
-- **Mobile:** (camera, location, push, etc.)
-- **Story:** (It'll be great for people who struggle with coming up with meals to make/eat and reducing time spent grocery shopping)
-- **Market:** (everyone)
-- **Habit:** (Will be opened 2-4 times a day)
-- **Scope:** (Yes, it can be done by the end of the semester, we will have at least 20 different receipes in the app)
-- **API:** (no API Key needed)
+- **Mobile:** camera, location, push, etc.
+- **Story:** It'll be great for people who struggle with coming up with meals to make/eat and reducing time spent grocery shopping
+- **Market:** everyone
+- **Habit:** Will be opened 2-4 times a day
+- **Scope:** Yes, it can be done by the end of the semester, we will have at least 20 different recipes in the app
+- **API:** no API Key needed
 
 ### Idea 2: Event Buddy
 - Mobile: EventBuddy uses mobile features like location to find nearby events and push notifications to remind users about upcoming activities.  
@@ -114,4 +114,5 @@ Each person adds their initials next to the ideas they like (3 votes each).
 **We're building:** 
 EventBuddy
 
-**Why:** 
+**Why:** EventBuddy solves a real problem for college students. Event info is spread across websites, social media, and flyers, so students miss things. Our app puts it all in one place. It uses phone features like location for nearby events and push notifications for reminders, so it's more than just a website. The scope is clear and doable this term since the first version only needs browsing, event details, and saving events, and we can add search, filters, and reminders if we have time. We can also use the Ticketmaster Discovery API for event data and add campus events by hand if needed.
+
