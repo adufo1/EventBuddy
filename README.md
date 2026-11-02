@@ -99,7 +99,8 @@ The bottom tab bar switches between Explore and Saved on every screen.
 
 ## GitHub Project board
 
-[Add screenshot of your Project Board with three milestones visible in this section]
+<img src="project_board.png" width=800>
+
 
 ## Issue cards
 
