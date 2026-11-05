@@ -58,8 +58,8 @@ EventBuddy is an Android app designed to help college students discover campus e
 
 **Tab Navigation** (Tab to Screen)
 
-- [ ] **Explore Tab:** Opens the Home / Explore screen
-- [ ] **Saved Tab:** Opens the Saved Events screen
+- [x] **Explore Tab:** Opens the Home / Explore screen
+- [x] **Saved Tab:** Opens the Saved Events screen
 
 **Flow Navigation** (Screen to Screen)
 
@@ -111,7 +111,7 @@ The bottom tab bar switches between Explore and Saved on every screen.
 
 - [x] Write product spec and wireframes in README
 - [x] Set up Android project and bottom tab navigation
-- Moved Browse Upcoming Events, Connect events API, and View Event Details to Sprint 2
+- [x] Moved Browse Upcoming Events, Connect events API, and View Event Details to Sprint 2
 
 <img src="sprint1_progress.gif" width=300>
 
