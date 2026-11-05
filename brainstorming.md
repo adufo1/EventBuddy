@@ -55,7 +55,7 @@
 
 ---
 
-## 🎯 Checkpoint
+## Checkpoint
 
 - [x] Adaeze has 3+ ideas
 - [x] Amya has 3+ ideas
