@@ -89,10 +89,6 @@ EventBuddy is an Android app designed to help college students discover campus e
 
 The bottom tab bar switches between Explore and Saved on every screen.
 
-### [BONUS] Interactive Prototype
-
-<!-- Add a link or GIF of your interactive prototype here -->
-
 <br>
 
 # Milestone 2 - Build Sprint 1 (Unit 8)
@@ -101,18 +97,24 @@ The bottom tab bar switches between Explore and Saved on every screen.
 
 <img src="project_board.png" width=800>
 
-
 ## Issue cards
 
-- [Add screenshot of your Project Board with the issues that you've been working on for this unit's milestone]
-- [Add screenshot of your Project Board with the issues that you're working on in the NEXT sprint. It should include issues for next unit with assigned owners.]
+**Issues worked on this sprint (Milestone 2):**
+
+<img src="issue_cards_sprint1.png" width=800>
+
+**Issues for next sprint (Milestone 3) with assigned owners:**
+
+<img src="issue_cards_sprint2.png" width=800>
 
 ## Issues worked on this sprint
 
-- List the issues you completed this sprint
-- [Add giphy that shows current build progress for Milestone 2]
+- [x] Write product spec and wireframes in README
+- [x] Set up Android project and bottom tab navigation
+- Moved Browse Upcoming Events, Connect events API, and View Event Details to Sprint 2
 
-<br>
+<img src="sprint1_progress.gif" width=300>
+
 
 # Milestone 3 - Build Sprint 2 (Unit 9)
 
