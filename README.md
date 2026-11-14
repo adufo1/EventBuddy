@@ -20,7 +20,7 @@ EventBuddy is an Android app designed to help college students discover campus e
 - **Market:** The target audience is college students and young adults who want to find campus events, club meetings, concerts, and local activities.
 - **Habit:** Users can open the app regularly to browse upcoming events, search for activities, save events they want to attend, and check event details.
 - **Scope:** The first version will focus on browsing events, viewing event details, saving favorite events, and viewing saved events. Search, category filters, location integration, and notifications can be added if time allows.
-- **API:** The Ticketmaster Discovery API is a potential source of event information. Campus specific events may need to be entered manually if they are not available through the API.
+- **API:** The OpenWebNinja Real-Time Events Search API provides real upcoming events in Baltimore. Results are saved on the phone for 24 hours to stay within the free plan's limits.
 
 ## Product Spec
 
@@ -131,7 +131,7 @@ The bottom tab bar switches between Explore and Saved on every screen.
 
 **In progress:**
 
-- [ ] Connect events API (Ticketmaster Discovery API). The code is done and the app uses sample events until the API key is approved.
+- [x] Connect events API (OpenWebNinja Real-Time Events Search API)
 
 **Cut user stories** (cut to focus on the required features):
 
