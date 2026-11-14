@@ -43,16 +43,16 @@ EventBuddy is an Android app designed to help college students discover campus e
 
 ### 2. Screen Archetypes
 
-- [ ] **Home / Explore Screen**
-  - [ ] User can browse a list of upcoming events with dates and locations
-  - [ ] User can tap an event to see more details
+- [x] **Home / Explore Screen**
+  - [x] User can browse a list of upcoming events with dates and locations
+  - [x] User can tap an event to see more details
   - [ ] (Optional) User can search events and filter by category
-- [ ] **Event Details Screen**
-  - [ ] User can view the event name, date, time, location, and description
-  - [ ] User can save or remove an event from favorites
-- [ ] **Saved Events Screen**
-  - [ ] User can view all events they saved
-  - [ ] User can open a saved event's details or remove it from the list
+- [x] **Event Details Screen**
+  - [x] User can view the event name, date, time, location, and description
+  - [x] User can save or remove an event from favorites
+- [x] **Saved Events Screen**
+  - [x] User can view all events they saved
+  - [x] User can open a saved event's details or remove it from the list
 
 ### 3. Navigation
 
@@ -63,17 +63,17 @@ EventBuddy is an Android app designed to help college students discover campus e
 
 **Flow Navigation** (Screen to Screen)
 
-- [ ] **Home / Explore Screen**
-  - [ ] Tapping an event leads to the Event Details screen
-  - [ ] Tapping the Saved tab leads to the Saved Events screen
-- [ ] **Event Details Screen**
-  - [ ] Tapping Back returns to the previous screen
-  - [ ] Tapping Save Event adds the event to Saved Events
-  - [ ] Tapping Remove from Saved removes the event from Saved Events
-- [ ] **Saved Events Screen**
-  - [ ] Tapping a saved event leads to the Event Details screen
-  - [ ] Removing an event updates the saved list
-  - [ ] Tapping the Explore tab returns to the Home / Explore screen
+- [x] **Home / Explore Screen**
+  - [x] Tapping an event leads to the Event Details screen
+  - [x] Tapping the Saved tab leads to the Saved Events screen
+- [x] **Event Details Screen**
+  - [x] Tapping Back returns to the previous screen
+  - [x] Tapping Save Event adds the event to Saved Events
+  - [x] Tapping Remove from Saved removes the event from Saved Events
+- [x] **Saved Events Screen**
+  - [x] Tapping a saved event leads to the Event Details screen
+  - [x] Removing an event updates the saved list
+  - [x] Tapping the Explore tab returns to the Home / Explore screen
 
 ## Wireframes
 
@@ -120,15 +120,28 @@ The bottom tab bar switches between Explore and Saved on every screen.
 
 ## GitHub Project board
 
-[Add screenshot of your Project Board with the updated status of issues for Milestone 3]
+<img src="project_board_sprint2.png" width=800>
 
 ## Completed user stories
 
-- List the completed user stories from this unit
-- List any pending user stories / any user stories you decided to cut from the original requirements
+- [x] Browse Upcoming Events
+- [x] View Event Details
+- [x] Save Favorite Events
+- [x] View Saved Events
 
-[Add video/gif of your current application that shows build progress]
+**In progress:**
+
+- [ ] Connect events API (Ticketmaster Discovery API). The code is done and the app uses sample events until the API key is approved.
+
+**Cut user stories** (cut to focus on the required features):
+
+- [ ] (Optional) Search Events
+- [ ] (Optional) Filter Events by Category
+- [ ] (Optional) Event Reminders
+- [ ] (Optional) Find Nearby Events
+
+<img src="sprint2_progress.gif" width=300>
 
 ## App Demo Video
 
-- Embed the YouTube/Vimeo link of your Completed Demo Day prep video
+[![EventBuddy Demo Video](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
