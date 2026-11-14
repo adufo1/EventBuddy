@@ -144,4 +144,4 @@ The bottom tab bar switches between Explore and Saved on every screen.
 
 ## App Demo Video
 
-[![EventBuddy Demo Video](https://img.youtube.com/vi/N2TcKT00Q9E/0.jpg)](https://youtu.be/N2TcKT00Q9E)
+[![EventBuddy Demo Video](https://img.youtube.com/vi/N2TcKT00Q9E/0.jpg)]((https://www.youtube.com/watch?v=N2TcKT00Q9E)
